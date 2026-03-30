@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "phone": "9876543210"
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "phone": "9876501234"
+  },
+  {
+    "id": 3,
+    "name": "Charlie Brown",
+    "email": "charlie@example.com",
+    "phone": "9876512345"
+  },
+  {
+    "id": 4,
+    "name": "David Lee",
+    "email": "david@example.com",
+    "phone": "9876523456"
+  },
+  {
+    "id": 5,
+    "name": "Eva Green",
+    "email": "eva@example.com",
+    "phone": "9876534567"
+  },
+  {
+    "id": 6,
+    "name": "Frank Miller",
+    "email": "frank@example.com",
+    "phone": "9876545678"
+  }
+]
